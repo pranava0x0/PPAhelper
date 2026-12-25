@@ -22,8 +22,8 @@
       } catch (e) {} // Storage may be unavailable; keep the default presentation.
     })();
   </script>
-  <link rel="preload" href="data/glossary.json?v=20261225a" as="fetch" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261225a">
+  <link rel="preload" href="data/glossary.json?v=20261225b" as="fetch" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261225b">
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
@@ -115,6 +115,7 @@
         <li><button type="button" class="toc-link" data-scroll-to="foundations-s8">RECs — ownership and retirement</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="scope-2-chain">From REC to carbon claim — the Scope 2 chain</button></li>
         <li><button type="button" class="toc-link" data-scroll-to="plan-site">Plan power for a site</button></li>
+        <li><button type="button" class="toc-link" data-scroll-to="load-brief">Write a load brief</button></li>
         <li><button type="button" class="toc-link" data-scroll-to="choose-contract">Choose a contract from the load and the generator</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="whos-who">Who's who — the parties behind every deal</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="bankable">What lenders require</button></li>
@@ -381,7 +382,73 @@
         <dd>Ask the facilities team what interruptions the operation can tolerate and what backup or storage arrangement supports it. A price hedge or an annual certificate match does not establish on-site backup capability.</dd>
       </dl>
       <p class="src"><a href="https://www.energy.gov/cmei/femp/federal-site-energy-procurement-options">DOE FEMP — Market types and off-site procurement routes</a></p>
-      <p><strong>Before you compare offers:</strong> name the person responsible for the electricity account, the evidence for the connection date, and the demand the site needs. Then <button type="button" class="nav-link-btn jump-chip" data-scroll-to="choose-contract">choose a contract route</button>.</p>
+      <p><strong>Before you compare offers:</strong> name the person responsible for the electricity account, the evidence for the connection date, and the demand the site needs. <button type="button" class="nav-link-btn jump-chip" data-scroll-to="load-brief">Put it in a load brief</button>, then <button type="button" class="nav-link-btn jump-chip" data-scroll-to="choose-contract">choose a contract route</button>.</p>
+
+      <hr class="rule">
+
+      <h2 id="load-brief">Write a load brief</h2>
+      <p>Give the utility, supplier and your own team the same starting facts. For an operating site, use interval consumption records and state the period covered. For an unbuilt site, label the forecast, its assumptions and low/base/high cases. Unknowns are useful when someone owns the next step.</p>
+      <details class="acc">
+        <summary>Worked example: an expanding factory</summary>
+        <div class="acc-body">
+          <p class="caption">Illustrative inputs, not market benchmarks or a utility offer.</p>
+          <dl class="buyer-guide">
+            <dt>Site and responsibility</dt><dd>Existing factory; address and serving utility to confirm. Operations manager holds the electricity account and will provide the bill and service agreement.</dd>
+            <dt>Demand and timing</dt><dd>Initial peak: 2 MW from the last 12 months of meter records. A second production line is planned for July 2028. Forecast peak after expansion: low 3 MW / base 4 MW / high 5 MW, depending on shift overlap.</dd>
+            <dt>Shape and flexibility</dt><dd>Two weekday shifts; lower overnight demand. Attach the interval file. Operations must confirm which processes can pause, for how long and with what notice; no interruption commitment yet.</dd>
+            <dt>Open question and owner</dt><dd>Utility service capacity and upgrade schedule: facilities manager to obtain written requirements before approving the expansion date. Procurement to confirm current tariff and renewal date.</dd>
+          </dl>
+        </div>
+      </details>
+      <details class="acc">
+        <summary>Worked example: a growing compute facility</summary>
+        <div class="acc-body">
+          <p class="caption">Illustrative forecast for a proposed site; no measured consumption or confirmed service date.</p>
+          <dl class="buyer-guide">
+            <dt>Site and responsibility</dt><dd>Proposed facility; location and serving utility pending. The facility operator will confirm who signs the supply agreement and who provides tenants with consumption data.</dd>
+            <dt>Demand and timing</dt><dd>Target opening: January 2028. Base forecast: 10 MW total facility demand at opening, growing to 30 MW by January 2030. Opening low/base/high: 6/10/12 MW; later: 20/30/36 MW. Assumptions depend on equipment delivery and occupancy.</dd>
+            <dt>Shape and flexibility</dt><dd>Draft hourly profile assumes steady demand; engineering must add cooling variation and equipment schedules. No curtailment commitment until operations identifies workloads that can pause and the required notice.</dd>
+            <dt>Open question and owner</dt><dd>Engineering to verify the facility-meter boundary and peak forecast; the utility contact to confirm the study, upgrade and service milestones. The target date is not a utility commitment.</dd>
+          </dl>
+        </div>
+      </details>
+      <details class="acc">
+        <summary>For compute facilities: IT load and total facility load</summary>
+        <div class="acc-body">
+          <p>IT equipment is only part of facility consumption: cooling, power conversion and other services also use energy. Power usage effectiveness (PUE) compares total facility energy with IT equipment energy over the same period. State which boundary your MW and MWh figures describe.</p>
+          <p>An annual PUE describes energy use over a year; it does not establish the peak demand to request from a utility. Have the facilities team check the peak forecast and avoid adding overhead twice if your estimate already covers the whole facility.</p>
+          <p class="src"><a href="https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf">DOE — Data-center design guide, §8.1</a></p>
+        </div>
+      </details>
+      <div class="load-brief-editor">
+        <label for="brief-text">Your load brief</label>
+        <p class="caption" id="brief-help">Replace the brackets and keep unknowns explicit. Examples above leave your draft unchanged. Copy or download to keep your work; it is not saved after a page reload.</p>
+        <textarea id="brief-text" rows="22" spellcheck="false" aria-describedby="brief-help">LOAD BRIEF — working assumptions, not a supply commitment
+Prepared by / date: [name, date]
+Site / location / serving utility: [address or candidate area; unknowns]
+Site status: [operating / proposed / expanding]
+Account holder / meter boundary / supply contract: [who, what is included]
+Contact with authority to procure: [name or role]
+
+Required service date and evidence: [target vs confirmed; utility document]
+Initial demand (MW) / date: [measured or forecast; peak vs average]
+Later demand (MW) / date: [ramp milestones and assumptions]
+Forecast low / base / high (MW): [at each milestone; drivers]
+Hourly shape / annual energy (MWh): [period, interval file or forecast; unknown if unavailable]
+Flexibility: [what can pause; MW, duration, notice; owner to confirm]
+
+Procurement requirements: [delivery, budget, term, environmental attributes]
+Existing obligations: [tariff, renewal, minimum demand; documents to check]
+Open questions / owner / due date: [service capacity, upgrades, data or approvals]
+Next document or decision: [what, from whom, by when]</textarea>
+        <div class="brief-actions" role="group" aria-label="Keep your load brief">
+          <button type="button" class="scenario-btn" id="brief-copy">Copy brief</button>
+          <button type="button" class="scenario-btn" id="brief-download">Download text</button>
+          <button type="button" class="scenario-btn" id="brief-print">Print brief</button>
+        </div>
+        <p class="caption" id="brief-status" role="status" aria-live="polite"></p>
+      </div>
+      <p><strong>Next:</strong> use the brief to <button type="button" class="nav-link-btn jump-chip" data-scroll-to="choose-contract">compare contract routes</button>. An unanswered service-date question belongs with the utility or facility operator before it becomes a promise in a procurement document.</p>
 
       <hr class="rule">
 
@@ -445,7 +512,7 @@
       <p>Start with the generator rows above: describe the output profile, delivery or settlement point, expected operating date and what the project can commit to deliver. Compare that product with the buyer's need before discussing price. Use the <button type="button" class="nav-link-btn jump-chip" data-view="projfin">project-finance workbench</button> to explore financing, then follow the <button type="button" class="nav-link-btn jump-chip" data-scroll-to="need-to-signature">signing sequence</button>.</p>
       <h3>Five questions before you ask for bids</h3>
       <ol class="steps">
-        <li><strong>What does the load need each hour?</strong> Use 12 months of interval data. Annual MWh alone hides the shape you must cover.</li>
+        <li><strong>What does the load need each hour?</strong> Use 12 months of interval data for an operating site, or a labeled hourly forecast with low/base/high assumptions for a new site. Annual MWh alone hides the shape you must cover.</li>
         <li><strong>Can this buyer take physical delivery?</strong> Check the utility territory, retail-choice rules, meter arrangement, and who will balance deviations.</li>
         <li><strong>What can the generator actually promise?</strong> Separate nameplate MW, expected MWh, hourly shape, availability, and a date-certain path through interconnection.</li>
         <li><strong>Which risks can each side carry?</strong> Put price, basis, shape, volume, curtailment, fuel, credit, and change in law into named rows before negotiating prose.</li>
@@ -765,7 +832,7 @@
       <h2 id="need-to-signature">From an energy need to a signed PPA</h2>
       <p class="lede">Each of these eight steps ends with a document or decision needed for the next stage.</p>
       <ol class="steps signing-path">
-        <li><strong>Write the load brief.</strong> Record site, 12 months of hourly use, growth or ramp, target energization date, procurement requirements, and hours that may curtail. <em>Output: one-page load brief.</em></li>
+        <li><strong>Write the load brief.</strong> Record site, 12 months of hourly use for an operating site or a labeled forecast for a new site, growth or ramp, target energization date, procurement requirements, and hours that may curtail. <em>Output: <button type="button" class="nav-link-btn jump-chip" data-scroll-to="load-brief">your load brief</button>.</em></li>
         <li><strong>Check the market path.</strong> Identify the utility, ISO/RTO, retail-choice rules, load and generator interconnection status, and whether a published hub can support a VPPA. <em>Output: physical, virtual, utility, or onsite route.</em></li>
         <li><strong>Size the product.</strong> Compare hourly load with expected generation. Do not match annual MWh and call the load served. Use <button class="nav-link-btn" data-view="datacenter">Serve the load</button> for a flat profile. <em>Output: MW, MWh, shape, and open-hour schedule.</em></li>
         <li><strong>Set the commercial guardrails.</strong> Define price structure, term, settlement or delivery point, REC ownership, volume tolerance, and the maximum credit exposure. Test a VPPA in the <button class="nav-link-btn" data-view="simulator">settlement simulator</button>. <em>Output: approval-ready term sheet.</em></li>
@@ -787,7 +854,7 @@
       <hr class="rule">
 
       <h2 id="checkpoint-learn">Checkpoint</h2>
-      <p class="quiz-note">Eight questions on the on-ramp, contract choice, and settlement mechanic. Seven right marks this stop done.</p>
+      <p class="quiz-note">Nine questions on the on-ramp, buyer responsibilities, contract choice, and settlement mechanic. Eight right marks this stop done.</p>
       <div class="quiz" data-quiz="learn"></div>
     </section>
 
@@ -2096,9 +2163,9 @@
   </footer>
 
   <!-- per-tab scripts (simulator, draft, projfin, stack) load on first visit: VIEW_SCRIPTS in app.js -->
-  <script src="assets/js/quiz-banks.js?v=20261225a" defer></script>
-  <script src="assets/js/quiz.js?v=20261225a" defer></script>
-  <script src="assets/js/app.js?v=20261225a" defer></script>
-  <script src="assets/js/content.js?v=20261225a" defer></script>
+  <script src="assets/js/quiz-banks.js?v=20261225b" defer></script>
+  <script src="assets/js/quiz.js?v=20261225b" defer></script>
+  <script src="assets/js/app.js?v=20261225b" defer></script>
+  <script src="assets/js/content.js?v=20261225b" defer></script>
 </body>
 </html>
