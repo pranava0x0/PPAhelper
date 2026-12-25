@@ -68,3 +68,5 @@ The settlement simulator and example term sheets illustrate contract mechanics; 
 November 6, 2026: added the Google × Brookfield hydro framework and Meta × Clinton operating-plant cases, separating signed obligations from announced capacity and undisclosed terms. Earlier case statuses retain their capture dates.
 
 November 7, 2026: added Sierra Estrella battery tolling and the UAMPS / NuScale cancellation, with the development and delivery stages kept distinct.
+
+December 25, 2026: Learn now offers task shortcuts, a site-planning and buyer-responsibility guide, and an editable load brief with factory and compute-facility examples. The brief supports measured use or forecasts, copying, text download and printing; edits remain in the page and are not saved after reload. The beginner storage explanation now covers balancing, power, duration and losses. See `docs/new-buyer-entry-review.md` for scope and verification limits.

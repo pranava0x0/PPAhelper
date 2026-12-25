@@ -1323,8 +1323,68 @@
   function wireScrollLinks() {
     document.querySelectorAll("[data-scroll-to]").forEach(function (b) {
       b.addEventListener("click", function () {
-        scrollToId(b.dataset.scrollTo);
+        if (b.dataset.scrollView) {
+          showView(b.dataset.scrollView).then(function () { scrollToId(b.dataset.scrollTo); });
+        } else {
+          scrollToId(b.dataset.scrollTo);
+        }
       });
+    });
+  }
+
+  /* The worksheet stays in this page. Examples never overwrite user text. */
+  function wireLoadBrief() {
+    var input = document.getElementById("brief-text");
+    var status = document.getElementById("brief-status");
+    var copy = document.getElementById("brief-copy");
+    var download = document.getElementById("brief-download");
+    var print = document.getElementById("brief-print");
+    var printout = document.createElement("pre");
+    printout.id = "brief-printout";
+    document.body.appendChild(printout);
+
+    function sync() {
+      var empty = !input.value.trim();
+      copy.disabled = download.disabled = print.disabled = empty;
+      status.textContent = empty ? "Write a brief before copying, downloading or printing." : "";
+    }
+    input.addEventListener("input", sync);
+    sync();
+
+    copy.addEventListener("click", function () {
+      var text = input.value;
+      if (!text.trim()) return;
+      function selectForCopy() {
+        input.focus();
+        input.select();
+        status.textContent = "Automatic copy is unavailable. The brief is selected; use your device's Copy command.";
+      }
+      if (!navigator.clipboard || !navigator.clipboard.writeText) { selectForCopy(); return; }
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Brief copied.";
+      }, selectForCopy);
+    });
+    download.addEventListener("click", function () {
+      if (!input.value.trim()) return;
+      var url = URL.createObjectURL(new Blob([input.value], { type: "text/plain;charset=utf-8" }));
+      var link = document.createElement("a");
+      link.href = url;
+      link.download = "load-brief.txt";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      status.textContent = "Text download requested.";
+    });
+    print.addEventListener("click", function () {
+      if (!input.value.trim()) return;
+      printout.textContent = input.value;
+      document.body.classList.add("printing-brief");
+      window.print();
+    });
+    window.addEventListener("afterprint", function () {
+      document.body.classList.remove("printing-brief");
+      printout.textContent = "";
     });
   }
 
@@ -1343,6 +1403,7 @@
     wireChooser();
     refreshProgressUI();
     wireScrollLinks();
+    wireLoadBrief();
     wireNav(); // last: binds every [data-view], including the generated footers, then shows the initial view
     loadGlossary();
   }
