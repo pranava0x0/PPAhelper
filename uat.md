@@ -1,6 +1,18 @@
 # UAT results — PPA Helper
 
-Created November 6, 2026. Last run November 7, 2026. The November 6 results below remain the PR #13 baseline; the follow-up section records PR #14.
+Created November 6, 2026. Last focused browser check December 25, 2026. The November results remain the PR #13/#14 baselines; the December section covers the new buyer entry flow.
+
+## December 25 — buyer entry and load brief
+
+All nine native test files pass. Focused live checks used the in-app browser at 375×812 and 1440×900, plus its default desktop size; width and document visibility were checked before interpreting geometry. This pass did not rerun the older performance/whole-site acceptance runner.
+
+- Task links reached deal basics, site responsibilities and generator guidance. Newcomer stayed Newcomer; the deal route also worked in Practitioner. Targets received focus. Cross-view links reached the existing utility-contract comparison and returned from Data centers to the site guide.
+- The load brief stayed editable in Newcomer. Opening the factory example and switching tabs preserved an edited sample. Clipboard text and the downloaded `load-brief.txt` matched the sample, including newlines, Unicode and angle brackets. The new tenant question showed the expected explanation and a 1/1 score after its correct answer.
+- Empty input disabled all three export actions. At 375 px each action measured 44 px high, with no horizontal document overflow. Keyboard Tab from the worksheet reached Copy brief with a visible 2 px solid focus outline.
+- Dark mobile and light desktop screenshots were inspected. Worksheet text/background contrast measured 15.11:1 dark and 17.75:1 light. No browser console errors were reported in the completed worksheet/checkpoint run.
+- Native tests exercise unavailable/rejected clipboard access, exact text in copy/download/print preparation, and print cleanup. **Native print-preview rendering and pagination were not visually verified:** clicking Print brief blocked subsequent script commands in the in-app browser, which did not expose the native dialog. No physical print was sent. This limitation is logged in `issues.md`.
+
+Code/content review checked navigation event ownership, view loading before target focus, text-only exports, blank-input behavior, quiz thresholds and source-supported copy. Revised “establish service first” to “identify the supply route,” avoiding an implied signing sequence, and clarified that the factory company holds the account while its manager supplies documents. No remaining blocking code findings were identified. Physical-device and full screen-reader checks were not performed.
 
 Static HTML/CSS/JavaScript. Serve with `python3 -m http.server 8000` and open `http://localhost:8000`. Nine views, seven course stops. No package installation is needed.
 
