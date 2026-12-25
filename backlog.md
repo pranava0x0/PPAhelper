@@ -10,7 +10,7 @@ User request: make the tool more useful to newcomers from data-center and AI com
 - **Supply strategies at the learner's scale.** Preserve chosen demand when changing strategy, scale quantities consistently, and clarify residual supply assumptions. Retain the gigawatt example as an option. *Priority: medium.*
 - **Buyer bill and commitment example.** Separate an illustrative retail bill, VPPA settlement and collateral; test a late load ramp. Extends the existing credit-example item. *Priority: medium.*
 - **Decision-led case entry.** Extend the existing contract-form filter item with beginner starting lessons and a tenant diligence checklist. *Priority: medium.*
-- **Correct the storage primer.** Replace the “can't be stored” claim with balancing and storage limits; see `issues.md`. *Priority: high.*
+- ✅ **Correct the storage primer.** Replaced the “can't be stored” claim with balancing and storage limits, with an EIA citation; see `issues.md`. *Completed 2026-12-25.*
 
 ## November 7 follow-up (PR #14)
 

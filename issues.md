@@ -4,7 +4,7 @@ Living audit trail. Each: date · area · description · root cause (**content b
 
 ## 2026-12-25 — New buyer entry review
 
-- **Learn says electricity cannot be stored.** *(content bug — Open)* Expected the beginner primer to agree with the app's storage lessons. The live Newcomer view instead shows “It can't be stored — so supply must match demand every second,” followed by “almost no large-scale storage.” The prose conflates real-time balancing with an inability to store energy. Replace the absolute claim with balancing generation, demand and storage flows, including power, duration and loss limits; next time reconcile introductory simplifications against the later tools. [EIA storage explainer](https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php). This review logs the correction; it does not change the app.
+- **Learn says electricity cannot be stored.** *(content bug — Fixed)* Expected the beginner primer to agree with the app's storage lessons. The live Newcomer view instead showed “It can't be stored — so supply must match demand every second,” followed by “almost no large-scale storage.” The prose conflated real-time balancing with an inability to store energy. Replaced the claim with generation/demand/storage balancing and power, duration, recharge and loss limits, citing the [EIA storage explainer](https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php). Next time reconcile introductory simplifications against the later tools. Fix: `index.html`, commit titled “Correct the beginner explanation of energy storage.”
 
 ## 2026-11-07 — Case and tool follow-up
 
