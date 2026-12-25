@@ -6,7 +6,7 @@ User request: make the tool more useful to newcomers from data-center and AI com
 
 - ✅ **Task-based entry and buyer responsibility.** Three persistent task links; facility, tenant and service-customer diligence questions in Learn. *Completed 2026-12-25.*
 - ✅ **Beginner connection orientation.** Learn separates connection, supply, price exposure, attributes and reliability, with direct links from Data centers and to the existing utility-contract comparison. Detailed taxonomy/lifecycle consolidation remains in the October backlog. *Completed 2026-12-25.*
-- **Worked one-page load brief.** Include forecasts for unbuilt sites, ramp assumptions, unknowns, and an optional IT-versus-facility/PUE note. Small first slice of the existing load-forecasting item. *Priority: high.*
+- ✅ **Worked load brief.** Editable worksheet with measured/forecast inputs, ramp assumptions, unknowns and owners; factory and compute examples, optional PUE note, copy/download/print actions and a buyer-responsibility checkpoint. *Completed 2026-12-25.*
 - **Supply strategies at the learner's scale.** Preserve chosen demand when changing strategy, scale quantities consistently, and clarify residual supply assumptions. Retain the gigawatt example as an option. *Priority: medium.*
 - **Buyer bill and commitment example.** Separate an illustrative retail bill, VPPA settlement and collateral; test a late load ramp. Extends the existing credit-example item. *Priority: medium.*
 - **Decision-led case entry.** Extend the existing contract-form filter item with beginner starting lessons and a tenant diligence checklist. *Priority: medium.*
