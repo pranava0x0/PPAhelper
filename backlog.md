@@ -2,10 +2,10 @@
 
 ## New buyer entry review (2026-12-25)
 
-User request: make the tool more useful to newcomers from data-center and AI companies while retaining its broad PPA audience. Review and concrete acceptance criteria: [new buyer entry review](docs/new-buyer-entry-review.md). Recommendations only; not implemented.
+User request: make the tool more useful to newcomers from data-center and AI companies while retaining its broad PPA audience. Review, implementation scope and acceptance criteria: [new buyer entry review](docs/new-buyer-entry-review.md).
 
-- **Task-based entry and buyer responsibility.** Link into existing lessons by understanding a deal, planning a site's power, or selling generation; clarify who controls the meter and electricity contract, including tenants. *Priority: high.*
-- **Beginner connection orientation.** Surface connection basics before the cases; distinguish delivery, price exposure, attributes and on-site reliability. Reuse the existing counterparty-vocabulary and transaction-map items rather than create parallel frameworks. *Priority: high.*
+- ✅ **Task-based entry and buyer responsibility.** Three persistent task links; facility, tenant and service-customer diligence questions in Learn. *Completed 2026-12-25.*
+- ✅ **Beginner connection orientation.** Learn separates connection, supply, price exposure, attributes and reliability, with direct links from Data centers and to the existing utility-contract comparison. Detailed taxonomy/lifecycle consolidation remains in the October backlog. *Completed 2026-12-25.*
 - **Worked one-page load brief.** Include forecasts for unbuilt sites, ramp assumptions, unknowns, and an optional IT-versus-facility/PUE note. Small first slice of the existing load-forecasting item. *Priority: high.*
 - **Supply strategies at the learner's scale.** Preserve chosen demand when changing strategy, scale quantities consistently, and clarify residual supply assumptions. Retain the gigawatt example as an option. *Priority: medium.*
 - **Buyer bill and commitment example.** Separate an illustrative retail bill, VPPA settlement and collateral; test a late load ramp. Extends the existing credit-example item. *Priority: medium.*

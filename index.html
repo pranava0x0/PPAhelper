@@ -22,8 +22,8 @@
       } catch (e) {} // Storage may be unavailable; keep the default presentation.
     })();
   </script>
-  <link rel="preload" href="data/glossary.json?v=20261107d" as="fetch" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261107d">
+  <link rel="preload" href="data/glossary.json?v=20261225a" as="fetch" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261225a">
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
@@ -61,6 +61,15 @@
       <p class="section-label">Start here · your learning path</p>
       <h1>Power purchase agreements, from scratch</h1>
       <p class="lede">A PPA sets the price, term and obligations for buying a generator's output or settling its market value. Start with the delivery route, work through the cash flows, then compare contract terms.</p>
+
+      <nav class="task-entry" aria-label="Choose your task">
+        <p class="section-label">What are you working on?</p>
+        <div class="task-links">
+          <button type="button" class="nav-link-btn jump-chip" data-scroll-to="stage-4">Understand a deal</button>
+          <button type="button" class="nav-link-btn jump-chip" data-scroll-to="plan-site">Plan power for a site</button>
+          <button type="button" class="nav-link-btn jump-chip" data-scroll-to="sell-output">Sell a project's output</button>
+        </div>
+      </nav>
 
       <div id="path-chooser" class="chooser">
         <div class="chooser-choices">
@@ -105,6 +114,7 @@
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="iso-rto-markets">The US wholesale markets — ISO/RTO by ISO/RTO</button></li>
         <li><button type="button" class="toc-link" data-scroll-to="foundations-s8">RECs — ownership and retirement</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="scope-2-chain">From REC to carbon claim — the Scope 2 chain</button></li>
+        <li><button type="button" class="toc-link" data-scroll-to="plan-site">Plan power for a site</button></li>
         <li><button type="button" class="toc-link" data-scroll-to="choose-contract">Choose a contract from the load and the generator</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="whos-who">Who's who — the parties behind every deal</button></li>
         <li data-level="2"><button type="button" class="toc-link" data-scroll-to="bankable">What lenders require</button></li>
@@ -342,6 +352,39 @@
 
       <hr class="rule">
 
+      <h2 id="plan-site">Plan power for a site</h2>
+      <p>Start with the site, its power needs, and the contracts you control. A factory, warehouse, office and compute facility all need a clear answer to the same first question.</p>
+      <h3>Who holds the electricity supply contract?</h3>
+      <p>Ownership of the building does not answer this on its own. Use the bill, lease or service agreement to establish who can make each decision.</p>
+      <dl class="buyer-guide">
+        <dt>You operate a facility</dt>
+        <dd>Identify the electricity account holder, meter boundary and person authorized to procure supply. Ask the utility or retailer what service is available, and ask facilities staff for interval consumption and growth plans.</dd>
+        <dt>You lease space or capacity</dt>
+        <dd>Check whether you buy electricity directly or pay the landlord or facility operator. Ask that party for the billing method, allocated consumption data and any renewable-attribute documentation. This applies to leased offices, industrial space and colocation capacity.</dd>
+        <dt>You buy a service</dt>
+        <dd>If you buy cloud computing or another hosted service, start with the provider: what electricity information and environmental claims does your agreement support? Establish which procurement decisions belong to the provider before pursuing a site-level power contract.</dd>
+      </dl>
+      <p class="caption">These are diligence questions, not fixed responsibilities by company type. Record the actual account holder, contract and contact.</p>
+      <p class="src"><a href="https://www.epa.gov/system/files/documents/2022-05/renewable_electricity_procurement.pdf">EPA — Procurement on behalf of tenants, suppliers and customers</a></p>
+
+      <h3 id="connection-basics">Connection, supply and claims are separate decisions</h3>
+      <dl class="buyer-guide">
+        <dt>Connect the site</dt>
+        <dd>Ask the serving utility for the available demand, service date, required studies or upgrades, costs and conditions. For a new or expanding site, keep that service schedule separate from the generator's delivery date.</dd>
+        <dt>Buy electricity</dt>
+        <dd>Establish ordinary utility or retail service first. A PPA, sleeved arrangement or green tariff may add to or change that route, depending on local options. <button type="button" class="nav-link-btn jump-chip" data-scroll-to="utility-contracts" data-scroll-view="examples">Compare supply agreements</button></dd>
+        <dt>Manage price exposure</dt>
+        <dd>A financial PPA changes cash flows without connecting your site. Compare its settlement with the electricity bill you still pay. <button type="button" class="nav-link-btn jump-chip" data-scroll-to="foundations-s5">See the settlement lesson</button></dd>
+        <dt>Support a clean-electricity claim</dt>
+        <dd>Establish who receives, allocates and retires the relevant certificates, and what consumption they cover. <button type="button" class="nav-link-btn jump-chip" data-scroll-to="foundations-s8">See REC ownership</button></dd>
+        <dt>Keep operations running</dt>
+        <dd>Ask the facilities team what interruptions the operation can tolerate and what backup or storage arrangement supports it. A price hedge or an annual certificate match does not establish on-site backup capability.</dd>
+      </dl>
+      <p class="src"><a href="https://www.energy.gov/cmei/femp/federal-site-energy-procurement-options">DOE FEMP — Market types and off-site procurement routes</a></p>
+      <p><strong>Before you compare offers:</strong> name the person responsible for the electricity account, the evidence for the connection date, and the demand the site needs. Then <button type="button" class="nav-link-btn jump-chip" data-scroll-to="choose-contract">choose a contract route</button>.</p>
+
+      <hr class="rule">
+
       <h2 id="choose-contract">Choose a contract from the load and the generator</h2>
       <p class="lede">Start with the job the contract must do. A PPA for a daytime office, a flat factory, and a new solar plant cannot use the same quantity, delivery, or risk terms.</p>
       <div class="card" style="margin-bottom:16px">
@@ -398,6 +441,8 @@
           </tbody>
         </table>
       </div>
+      <h3 id="sell-output">Sell a project's output</h3>
+      <p>Start with the generator rows above: describe the output profile, delivery or settlement point, expected operating date and what the project can commit to deliver. Compare that product with the buyer's need before discussing price. Use the <button type="button" class="nav-link-btn jump-chip" data-view="projfin">project-finance workbench</button> to explore financing, then follow the <button type="button" class="nav-link-btn jump-chip" data-scroll-to="need-to-signature">signing sequence</button>.</p>
       <h3>Five questions before you ask for bids</h3>
       <ol class="steps">
         <li><strong>What does the load need each hour?</strong> Use 12 months of interval data. Annual MWh alone hides the shape you must cover.</li>
@@ -956,7 +1001,7 @@
       </div>
       <p class="src"><a href="https://www.wbcsd.org/wp-content/uploads/2023/10/Pricing-structures-for-corporate-renewable-PPAs.pdf">WBCSD — Pricing structures for corporate PPAs</a> · <a href="https://www.epa.gov/statelocalenergy/customer-power-purchase-agreements">EPA — Customer PPAs</a></p>
 
-      <h2 style="margin-top:28px">Utility contract types</h2>
+      <h2 style="margin-top:28px" id="utility-contracts">Utility contract types</h2>
       <p>Where a buyer can't or won't contract directly with a developer, it buys through a utility or retail supplier. These are the four structures it uses instead — and which hyperscaler energy roles explicitly require knowledge of.</p>
       <div class="grid cols-2">
         <div class="card">
@@ -1521,6 +1566,7 @@
       <p class="lede" id="dc-why">—</p>
       <div class="kpi" id="dc-demand" style="max-width:600px"></div>
       <p class="jump-row"><button type="button" class="nav-link-btn jump-chip" data-scroll-to="case-studies">Jump to the cases <span aria-hidden="true">↓</span></button></p>
+      <p class="jump-row">New to buying power? <button type="button" class="nav-link-btn jump-chip" data-scroll-to="plan-site" data-scroll-view="foundations">Start with your site and responsibilities</button> before comparing these deals.</p>
 
       <div class="card" style="margin-top:20px" id="headline-decoder">
         <p class="section-label">Read a deal headline</p>
@@ -2050,9 +2096,9 @@
   </footer>
 
   <!-- per-tab scripts (simulator, draft, projfin, stack) load on first visit: VIEW_SCRIPTS in app.js -->
-  <script src="assets/js/quiz-banks.js?v=20261107d" defer></script>
-  <script src="assets/js/quiz.js?v=20261107d" defer></script>
-  <script src="assets/js/app.js?v=20261107d" defer></script>
-  <script src="assets/js/content.js?v=20261107d" defer></script>
+  <script src="assets/js/quiz-banks.js?v=20261225a" defer></script>
+  <script src="assets/js/quiz.js?v=20261225a" defer></script>
+  <script src="assets/js/app.js?v=20261225a" defer></script>
+  <script src="assets/js/content.js?v=20261225a" defer></script>
 </body>
 </html>

@@ -522,6 +522,12 @@ button, a, input, [tabindex] { touch-action: manipulation; }
 .nav-link-btn { background: none; border: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
 .jump-row { margin: 12px 0 0; }
 .nav-link-btn.jump-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+.task-entry { margin: 0 0 18px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.task-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.task-links button { text-align: left; }
+.buyer-guide { max-width: 76ch; margin: 16px 0; }
+.buyer-guide dt { font-weight: 650; padding-top: 12px; border-top: 1px solid var(--border); }
+.buyer-guide dd { margin: 4px 0 12px; }
 
 /* ---- compact masthead + touch targets (after the base control rules so they win) ---- */
 @media (max-width: 639px) {

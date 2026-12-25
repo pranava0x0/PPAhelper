@@ -1,6 +1,6 @@
 # Make the first visit useful to a new power buyer
 
-2026-12-25 · Recommendation, not an implemented product change.
+2026-12-25 · Review and implementation record. The user approved task entry, buyer responsibilities, the load brief and the storage correction.
 
 The app already covers data-center contracts in depth. The next improvement should help a newcomer decide what to do with that material. Keep the general US PPA curriculum; use data centers alongside factories, offices and other electricity buyers.
 
@@ -87,4 +87,12 @@ Before release: verify route links and mode transitions in the browser at 375×8
 
 ## Accuracy correction to include
 
-Learn's “It can't be stored” heading is misleading and conflicts with the storage lessons. Replace it with an explanation of balancing generation, demand and storage flows, and storage's power, duration and loss limits. [EIA's storage explainer](https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php) documents the relevant technologies. Logged separately in `issues.md`; not fixed by this review.
+Learn's “It can't be stored” heading was misleading and conflicted with the storage lessons. Corrected in `36ed974`: balancing generation, demand and storage flows, plus storage's power, duration and loss limits. Source: [EIA's storage explainer](https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php).
+
+## Implementation contract
+
+Task links reuse the existing scroll/focus mechanism and remain visible in both experience modes. A link may specify a destination view; when clicked, that view finishes loading before the target is focused. Neither choosing a task nor reading the site orientation changes course completion or experience level. The site route connects a responsibility checklist to the existing contract table and signing sequence; it does not introduce another transaction map.
+
+Implemented task entry and responsibility/orientation content. Browser checks at 375×812 reached the site and generator targets, crossed to the existing utility-contract comparison, and retained Newcomer mode. The deal shortcut also worked in Practitioner. Focus followed each target; the mobile view had no horizontal content overflow. Static cross-view checks guard wrong-view targets and duplicate navigation handlers.
+
+The load brief will be an editable text worksheet with a blank template and two separate, read-only worked examples (a factory and a compute facility). Opening an example must not replace the user's work. Copy and download use exactly the current worksheet text; copy failure leaves selectable text and an explicit message. Empty content cannot be exported. A print action prints the current worksheet, including text beyond the editing viewport. Inputs stay in the page, without persistence or network transmission. Success means a new user can record measured data or labeled forecasts, unknowns and owners, and take that brief away without changing experience mode.
