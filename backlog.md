@@ -1,5 +1,17 @@
 # Backlog — PPA Helper
 
+## New buyer entry review (2026-12-25)
+
+User request: make the tool more useful to newcomers from data-center and AI companies while retaining its broad PPA audience. Review and concrete acceptance criteria: [new buyer entry review](docs/new-buyer-entry-review.md). Recommendations only; not implemented.
+
+- **Task-based entry and buyer responsibility.** Link into existing lessons by understanding a deal, planning a site's power, or selling generation; clarify who controls the meter and electricity contract, including tenants. *Priority: high.*
+- **Beginner connection orientation.** Surface connection basics before the cases; distinguish delivery, price exposure, attributes and on-site reliability. Reuse the existing counterparty-vocabulary and transaction-map items rather than create parallel frameworks. *Priority: high.*
+- **Worked one-page load brief.** Include forecasts for unbuilt sites, ramp assumptions, unknowns, and an optional IT-versus-facility/PUE note. Small first slice of the existing load-forecasting item. *Priority: high.*
+- **Supply strategies at the learner's scale.** Preserve chosen demand when changing strategy, scale quantities consistently, and clarify residual supply assumptions. Retain the gigawatt example as an option. *Priority: medium.*
+- **Buyer bill and commitment example.** Separate an illustrative retail bill, VPPA settlement and collateral; test a late load ramp. Extends the existing credit-example item. *Priority: medium.*
+- **Decision-led case entry.** Extend the existing contract-form filter item with beginner starting lessons and a tenant diligence checklist. *Priority: medium.*
+- **Correct the storage primer.** Replace the “can't be stored” claim with balancing and storage limits; see `issues.md`. *Priority: high.*
+
 ## November 7 follow-up (PR #14)
 
 - ✅ **Two contract cases:** Sierra Estrella battery toll and the cancelled UAMPS / NuScale development project, with primary sources and explicit undisclosed-term limits.
