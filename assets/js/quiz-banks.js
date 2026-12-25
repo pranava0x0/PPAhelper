@@ -85,12 +85,22 @@
       {
         prompt: "What should a buyer prepare before asking developers for PPA bids?",
         opts: [
-          { t: "A load brief with interval use, growth, location, target date, and procurement requirements", correct: true },
+          { t: "A load brief with measured use or a labeled forecast, growth, location, target date, and procurement requirements", correct: true },
           { t: "A finished long-form PPA with no open terms" },
           { t: "Only its annual electricity bill" },
           { t: "A final board approval for an unnamed project" }
         ],
-        explain: "The procurement starts with the need. A one-page load brief gives every bidder the same hourly use, ramp, site, timing, and goal. Annual MWh alone hides the shape and open hours that the contract must cover."
+        explain: "The procurement starts with the need. A load brief gives every bidder the same hourly use or forecast, ramp, site, timing, and goal. For an unbuilt site, label assumptions and unknowns rather than invent consumption history. Annual MWh alone hides the shape and open hours that the contract must cover."
+      },
+      {
+        prompt: "You lease space for a new operation and electricity is billed by the facility operator. What should you establish first?",
+        opts: [
+          { t: "Who holds the supply contract, what the lease covers, and which consumption records the operator can provide", correct: true },
+          { t: "Which generator will sign your direct physical PPA" },
+          { t: "A renewable certificate purchase that guarantees the site opens on time" },
+          { t: "A load forecast presented as twelve months of measured use" }
+        ],
+        explain: "Start with the operator and the actual lease or service agreement. Establish the account holder, your procurement rights, the metering boundary and the evidence available. Leasing space does not by itself establish who can contract electricity or claim its environmental attributes."
       }
     ],
 

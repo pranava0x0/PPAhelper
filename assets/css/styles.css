@@ -21,6 +21,8 @@
   --accent: #2563eb;
   --accent-ink: #ffffff;
   --accent-soft: #e7effe;
+  --print-bg: #ffffff;
+  --print-text: #101828;
 
   /* semantic money-flow — only ever on settlement direction */
   --flow-credit: #1a8f52;     /* party receives */
@@ -522,6 +524,32 @@ button, a, input, [tabindex] { touch-action: manipulation; }
 .nav-link-btn { background: none; border: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
 .jump-row { margin: 12px 0 0; }
 .nav-link-btn.jump-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+.task-entry { margin: 0 0 18px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.task-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.task-links button { text-align: left; }
+.buyer-guide { max-width: 76ch; margin: 16px 0; }
+.buyer-guide dt { font-weight: 650; padding-top: 12px; border-top: 1px solid var(--border); }
+.buyer-guide dd { margin: 4px 0 12px; }
+.load-brief-editor { margin: 18px 0; }
+.load-brief-editor label { display: block; font-weight: 650; margin-bottom: 6px; }
+#brief-text {
+  display: block; width: 100%; min-height: 240px; padding: 14px;
+  border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--text);
+  font: 16px/1.5 var(--font-mono); resize: vertical;
+}
+.brief-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 6px; }
+.brief-actions button:disabled { opacity: 0.6; cursor: default; }
+#brief-status { min-height: 1.55em; }
+#brief-printout { display: none; }
+@media print {
+  body.printing-brief { background: var(--print-bg); color: var(--print-text); }
+  body.printing-brief > :not(#brief-printout) { display: none !important; }
+  body.printing-brief > #brief-printout {
+    display: block; white-space: pre-wrap; overflow-wrap: anywhere;
+    font: 11pt/1.4 var(--font-mono); margin: 0;
+  }
+}
 
 /* ---- compact masthead + touch targets (after the base control rules so they win) ---- */
 @media (max-width: 639px) {

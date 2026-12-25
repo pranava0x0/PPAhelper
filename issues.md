@@ -2,6 +2,12 @@
 
 Living audit trail. Each: date · area · description · root cause (**content bug** / **code bug** / **test bug**) · status.
 
+## 2026-12-25 — New buyer entry review
+
+- **Native print dialog unavailable to the browser check.** *(verification limitation — Open)* Expected to inspect the worksheet's print preview after clicking Print brief. The in-app browser timed out on the click and subsequent script evaluation, while its accessibility snapshot still showed the page; app discovery also timed out. The native dialog was not exposed through the available automation surface, so its rendering and pagination could not be inspected. Next time verify native preview in a browser with accessible print controls; retain the native tests for exact print text and cleanup, and do not describe those as a visual print test.
+
+- **Learn says electricity cannot be stored.** *(content bug — Fixed)* Expected the beginner primer to agree with the app's storage lessons. The live Newcomer view instead showed “It can't be stored — so supply must match demand every second,” followed by “almost no large-scale storage.” The prose conflated real-time balancing with an inability to store energy. Replaced the claim with generation/demand/storage balancing and power, duration, recharge and loss limits, citing the [EIA storage explainer](https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php). Next time reconcile introductory simplifications against the later tools. Fix: `index.html`, commit titled “Correct the beginner explanation of energy storage.”
+
 ## 2026-11-07 — Case and tool follow-up
 
 - **Paint metrics sampled before delivery.** *(test bug — Fixed, review round two)* Expected the cold-load report to contain FCP and observed LCP. One run reached the fixed 100 ms wait before paint observers delivered, yielding missing FCP and a zero LCP. Wait for both observations before collecting timings. Next time, fail a missing metric instead of interpreting an unobserved paint as a fast paint.

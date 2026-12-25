@@ -1,5 +1,17 @@
 # Backlog — PPA Helper
 
+## New buyer entry review (2026-12-25)
+
+User request: make the tool more useful to newcomers from data-center and AI companies while retaining its broad PPA audience. Review, implementation scope and acceptance criteria: [new buyer entry review](docs/new-buyer-entry-review.md).
+
+- ✅ **Task-based entry and buyer responsibility.** Three persistent task links; facility, tenant and service-customer diligence questions in Learn. *Completed 2026-12-25.*
+- ✅ **Beginner connection orientation.** Learn separates connection, supply, price exposure, attributes and reliability, with direct links from Data centers and to the existing utility-contract comparison. Detailed taxonomy/lifecycle consolidation remains in the October backlog. *Completed 2026-12-25.*
+- ✅ **Worked load brief.** Editable worksheet with measured/forecast inputs, ramp assumptions, unknowns and owners; factory and compute examples, optional PUE note, copy/download/print actions and a buyer-responsibility checkpoint. *Completed 2026-12-25.*
+- **Supply strategies at the learner's scale.** Preserve chosen demand when changing strategy, scale quantities consistently, and clarify residual supply assumptions. Retain the gigawatt example as an option. *Priority: medium.*
+- **Buyer bill and commitment example.** Separate an illustrative retail bill, VPPA settlement and collateral; test a late load ramp. Extends the existing credit-example item. *Priority: medium.*
+- **Decision-led case entry.** Extend the existing contract-form filter item with beginner starting lessons and a tenant diligence checklist. *Priority: medium.*
+- ✅ **Correct the storage primer.** Replaced the “can't be stored” claim with balancing and storage limits, with an EIA citation; see `issues.md`. *Completed 2026-12-25.*
+
 ## November 7 follow-up (PR #14)
 
 - ✅ **Two contract cases:** Sierra Estrella battery toll and the cancelled UAMPS / NuScale development project, with primary sources and explicit undisclosed-term limits.

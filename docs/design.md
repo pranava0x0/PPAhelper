@@ -29,3 +29,5 @@
 - **Teaching voice:** explain delivery, cost, financing and risk allocation. Attribute reported viewpoints and distinguish contract requirements from procurement preferences.
 
 - **Tool actions:** put Generate before the draft inputs and keep it below the measured masthead while editing. Result jumps expose the output toolbar and restore a route to the inputs. Scenario selection precedes contract inputs; settlement results have an explicit jump.
+
+- **Task entry:** use compact text links above the experience chooser, available in both modes. Buyer responsibilities use a stacked definition list with rule lines; no separate industry theme. The load brief uses a full-width text worksheet and plain examples; print only the worksheet when its Print action is used.
