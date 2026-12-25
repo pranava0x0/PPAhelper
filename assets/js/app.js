@@ -1323,7 +1323,11 @@
   function wireScrollLinks() {
     document.querySelectorAll("[data-scroll-to]").forEach(function (b) {
       b.addEventListener("click", function () {
-        scrollToId(b.dataset.scrollTo);
+        if (b.dataset.scrollView) {
+          showView(b.dataset.scrollView).then(function () { scrollToId(b.dataset.scrollTo); });
+        } else {
+          scrollToId(b.dataset.scrollTo);
+        }
       });
     });
   }

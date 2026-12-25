@@ -63,6 +63,18 @@ test("every data-view target resolves to a view section", () => {
   targets.forEach((v) => assert.ok(viewIds.has(v), "data-view='" + v + "' has no matching view"));
 });
 
+test("cross-view section links resolve inside their destination view", () => {
+  const links = [...html.matchAll(/<button\b[^>]*data-scroll-view="([^"]+)"[^>]*>/g)];
+  assert.ok(links.length > 0, "expected cross-view section links");
+  links.forEach(([tag, view]) => {
+    const target = tag.match(/data-scroll-to="([^"]+)"/);
+    assert.ok(target, "section link needs a target");
+    assert.ok(!/\bdata-view=/.test(tag), "two navigation handlers would race on this link");
+    const panel = html.match(new RegExp('<section[^>]*id="view-' + view + '"[\\s\\S]*?<\\/section>'));
+    assert.ok(panel && panel[0].includes('id="' + target[1] + '"'), "target outside destination: " + target[1]);
+  });
+});
+
 test("app.js VIEWS array matches the nav tabs", () => {
   const m = appJs.match(/var VIEWS = \[([^\]]*)\]/);
   assert.ok(m, "VIEWS array not found in app.js");
